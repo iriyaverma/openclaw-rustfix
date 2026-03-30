@@ -1,0 +1,39 @@
+{
+  "name": "openclaw-rustfix",
+  "version": "1.0.0",
+  "description": "Paste Rust compiler errors and get plain-English explanations with fixes — covers borrow checker, lifetimes, traits, types, macros, async, and more.",
+  "type": "module",
+  "openclaw": {
+    "extensions": ["./index.ts"],
+    "compat": {
+      "pluginApi": ">=2026.3.24-beta.2",
+      "minGatewayVersion": "2026.3.24-beta.2"
+    },
+    "build": {
+      "openclawVersion": "2026.3.24-beta.2",
+      "pluginSdkVersion": "2026.3.24-beta.2"
+    }
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "peerDependencies": {
+    "openclaw": "*"
+  },
+  "devDependencies": {
+    "@sinclair/typebox": "^0.34.0",
+    "typescript": "^5.7.0",
+    "vitest": "^4.1.0"
+  },
+  "keywords": [
+    "openclaw",
+    "plugin",
+    "rust",
+    "compiler",
+    "borrow-checker",
+    "error",
+    "debugging"
+  ],
+  "license": "MIT"
+}

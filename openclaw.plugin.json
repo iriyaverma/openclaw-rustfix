@@ -1,0 +1,10 @@
+{
+  "id": "rustfix",
+  "name": "RustFix",
+  "description": "Paste Rust compiler errors and get plain-English explanations with fixes — covers borrow checker, lifetimes, traits, types, macros, async, and more.",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}
